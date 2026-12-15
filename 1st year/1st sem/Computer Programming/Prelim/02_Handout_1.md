@@ -57,3 +57,18 @@ class Skeleton {
         abstract, continue, assert, boolean, break, byte, case, catch, char, class, const, continue, default, do, double, else, enum, extends, final, finally, float, for, goto, if, implements, import, instanceof, int, interface, long, native, new, package, private, protected, public, return, short, static, strictfp, super, switch, synchronized, this, throw, throws, transient, try, void, volatile, while
     <details>
 
+* **public**
+    * Its a type of access or visibility
+    * Its a **Modifier** 
+* **static**
+    * **static keyword** tells that this is a class method
+* **void**
+    * This means that the main is a **non-value-returning method**
+    * Main is **not expected to return any value**
+* **main**
+    * known as **Main Method**
+    * The execution must always begin with this: **Main Method**
+
+* **Java Development Kit (JDK)**
+    * This includes complete JRE tools for developing, debugging, and monitoring Java applications.
+    * Its intalled on your computer to **Write, Compile and Execute** Java Programs.
