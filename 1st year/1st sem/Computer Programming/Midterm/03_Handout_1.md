@@ -51,3 +51,4 @@
         3. **Floating-point literals**: Numbers with a decimal fraction; `float` requires suffix `f`/`F` to avoid loss-of-precision compiler errors.
         4. **Character literals**: Enclosed in single quotes (`' '`); supports Unicode (`'\u004E'`) and escape sequences with a backslash (`'\n'` for newline, `'\t'` for tab, `'\"'` for double quote).
         5. **String literals**: Enclosed in double quotes (`" "`) (`String s = "All emotions are valid";`).
+```[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
