@@ -24,9 +24,9 @@
 * It is a virtual machine that runs Java Applications as a run-time engine.
 * Two (2) broad categories:
     * **Compilers**
-        * The program is written in natural English-like syntax with compilers, and then the language then translates the entire code into machine language
+        * The program is **written in natural English-like syntax** with compilers, and then the language then translates the entire code into machine language
     * **Interpreters**
-        * This checks the bytecode and communicates with the operating system.
+        * This checks the **bytecode** and **communicates with the operating system**.
         * Executing the bytecode instructions line by line.
 
 ## Java APIs
@@ -35,8 +35,8 @@
 
         * **Java APIs**
             * These are pre-written Java Program that plug and play existing functionality into a code, such as:
-                * Getting the time and date
-                * Performing mathematical operations
-                * Manipulating text
+                * **Getting the time and date**
+                * **Performing mathematical operations**
+                * **Manipulating text**
     
 
