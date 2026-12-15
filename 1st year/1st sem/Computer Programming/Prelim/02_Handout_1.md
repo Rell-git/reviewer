@@ -33,10 +33,10 @@
 * **API (Application Programming Interface)**
     * These are important software components bundled with the java Platform.
 
-    * **Java APIs**
-        * These are pre-written Java Program that plug and play existing functionality into a code, such as:
-            * Getting the time and date
-            * Performing mathematical operations
-            * Manipulating text
+        * **Java APIs**
+            * These are pre-written Java Program that plug and play existing functionality into a code, such as:
+                * Getting the time and date
+                * Performing mathematical operations
+                * Manipulating text
     
-    
+
