@@ -1,0 +1,64 @@
+name: Update README Map
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - 'README.md'
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: updated readme
+        run: |
+          python3 -c '
+          import os, re
+
+          IGNORE = {".git", ".github"}
+
+          def build_tree(dir_path=".", prefix=""):
+              entries = sorted(
+                  [e for e in os.listdir(dir_path) if e not in IGNORE],
+                  key=lambda x: (not os.path.isdir(os.path.join(dir_path, x)), x.lower())
+              )
+              lines = []
+              for i, entry in enumerate(entries):
+                  is_last = (i == len(entries) - 1)
+                  connector = "└── " if is_last else "├── "
+                  full_path = os.path.join(dir_path, entry).replace("\\", "/")
+                  is_dir = os.path.isdir(full_path)
+                  link_path = f"{full_path}/" if is_dir else full_path
+                  lines.append(f"{prefix}{connector}**[{entry}](<{link_path}>)**<br>")
+                  if is_dir:
+                      extension = "    " if is_last else "│   "
+                      lines.extend(build_tree(full_path, prefix + extension))
+              return lines
+
+          tree_md = "\n".join(build_tree())
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"<!-- TREE_START -->.*?<!-- TREE_END -->",
+              f"<!-- TREE_START -->\n{tree_md}\n<!-- TREE_END -->",
+              content,
+              flags=re.DOTALL
+          )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          '
+
+      - name: updated readme
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "docs: update repository map" && git push)
