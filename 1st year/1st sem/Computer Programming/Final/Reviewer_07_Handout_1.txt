@@ -1,57 +1,57 @@
 Strings:
-    ├— Its a [sequence of characters] widely used in java programming
-    ├— String Index:
-    ├————— Each character in a string has a specific position wherein the position of the [first character starts at index 0].
-
+    ├—— Its a [sequence of characters] widely used in java programming
+    ├—— String Index:
+    |   ├—— Each character in a string has a specific position wherein the position of the [first character starts at index 0].
+    |
 Creating Strings:
-    ├— A string can be written in two ways:
-    ├————— [Directly assigning a string literal] to a string object
-    ├————— Using [new] keyword
-    ├— Constructor (6 TOTAL)
-    ├————— String()
-    ├————————— Default constructor
-    ├————————— It creates a String object in the [heap area] with no value.
-    ├————— String(String str)
-    ├————————— The most common String constructor used in java.
-    ├————— String(char chars[])
-    ├————————— used to create String object and store the array of characters in it.
-    ├————— String(char chars[]. int startIndex, int count)
-    ├————————— used to create and initialize a string object with a subrange of character array.
-    ├————— String(byte bytesArr[])
-    ├————————— used to create new String object by decoding given array of bytes such as decoding ASCII values according to the system's default character set.
-    ├————— String(byte byteArr[], int startIndex, int count)
-    ├————————— The concept of startIndex and count in the 4th String constructor applies here
-
+    ├—— A string can be written in two ways:
+    |       ├—— [Directly assigning a string literal] to a string object
+    |       ├—— Using [new] keyword
+    ├—— Constructor (6 TOTAL)
+    |       ├—— String()
+    |           ├—— Default constructor
+    |           ├—— It creates a String object in the [heap area] with no value.
+    |       ├—— String(String str)
+    |           ├—— The most common String constructor used in java.
+    |       ├—— String(char chars[])
+    |           ├—— used to create String object and store the array of characters in it.
+    |       ├—— String(char chars[]. int startIndex, int count)
+    |           ├—— used to create and initialize a string object with a subrange of character array.
+    |       ├—— String(byte bytesArr[])
+    |           ├—— used to create new String object by decoding given array of bytes such as decoding ASCII values according to the system's default character set.
+    |       ├—— String(byte byteArr[], int startIndex, int count)
+    |           ├—— The concept of startIndex and count in the 4th String constructor applies here
+    |
 String Methods (11)
-    ├— The string class has various methods used to perform operations on Strings.
-    ├— The methods can only create and return a new String containing the result of the operation.
-    ├—charAt()
-    ├————— This method [returns the character present in the specified index].
-    ├— trim()
-    ├————— This methid [removes the leading(starting) and trailing (ending) whitespaces] from a string.
-    ├— replace()
-    ├————— This method [changes the matching occurences of a text or character in the string] with the new text or character.
-    ├— equals()
-    ├————— This method [returns true if two strings are identical] and false if not
-    ├— toLowerCase()
-    ├————— This method [changes all characters in the string to lowercase].
-    ├— length()
-    ├————— This method [returns the number of characters in a string].
-    ├— concat()
-    ├————— This method [returns a new string based on two (2) concatenated or joiend strings].
-    ├— indexOf()
-    ├————— this method [returns the index or the [position] of the first occurence of the specified character/substring] within the string.
-    ├— compareTo()
-    ├————— This method [compares or matches two (2) strings based on the directory] order
-    
+    ├—— The string class has various methods used to perform operations on Strings.
+    ├—— The methods can only create and return a new String containing the result of the operation.
+    ├—— charAt()
+    |   ├—— This method [returns the character present in the specified index].
+    ├—— trim()
+    |   ├—— This methid [removes the leading(starting) and trailing (ending) whitespaces] from a string.
+    ├—— replace()
+    |   ├—— This method [changes the matching occurences of a text or character in the string] with the new text or character.
+    ├—— equals()
+    |   ├—— This method [returns true if two strings are identical] and false if not
+    ├—— toLowerCase()
+    |   ├—— This method [changes all characters in the string to lowercase].
+    ├—— length()
+    |   ├—— This method [returns the number of characters in a string].
+    ├—— concat()
+    |   ├—— This method [returns a new string based on two (2) concatenated or joiend strings].
+    ├—— indexOf()
+    |   ├—— this method [returns the index or the [position] of the first occurence of the specified character/substring] within the string.
+    ├—— compareTo()
+    |   ├—— This method [compares or matches two (2) strings based on the directory] order
+    |
 Arrays
-    ├— It represents data in a [connected space in the computer memory].
-    ├— Facts
-    ├————— The elements in the array are determining an array.
-    ├————— All elements in array are [must have determined by the index].
-    ├————— The elements of and array can be referred to by an array name and an index.
-    ├— Multi-Dimentional Arrays
-    ├————— It refers to an [array of arrays].
-    ├————— used to create 3D/2D faces
+    ├—— It represents data in a [connected space in the computer memory].
+    ├—— Facts
+    |   ├—— The elements in the array are determining an array.
+    |   ├—— All elements in array are [must have determined by the index].
+    |   ├—— The elements of and array can be referred to by an array name and an index.
+    ├—— Multi-Dimentional Arrays
+    |   ├—— It refers to an [array of arrays].
+    |   ├—— used to create 3D/2D faces
 
 -- Written By: Talurong (chrsct)
