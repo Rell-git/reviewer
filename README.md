@@ -9,7 +9,7 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
   * [**1st sem/**](<./1st year/1st sem/>)
     * [**Computer Programming/**](<./1st year/1st sem/Computer Programming/>)
       * [**Final/**](<./1st year/1st sem/Computer Programming/Final/>)
-        * [Strings_And_Arrays.txt](<./1st year/1st sem/Computer Programming/Final/Strings_And_Arrays.txt>)
+        * [07_Handout_1.txt](<./1st year/1st sem/Computer Programming/Final/07_Handout_1.txt>)
       * [**Prelim/**](<./1st year/1st sem/Computer Programming/Prelim/>)
         * [01_Handout_1.md](<./1st year/1st sem/Computer Programming/Prelim/01_Handout_1.md>)
     * [**Introduction to computing/**](<./1st year/1st sem/Introduction to computing/>)
