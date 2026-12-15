@@ -1,0 +1,42 @@
+## The Java Environment
+* **Java**
+    * Its a free-to-use and highly dynamic high-level programming language for coding programs.
+
+* **Java Runtime Environment (JRE)**
+    * It is the software that Java Programs require to run correctly.
+    * It provides class libraries and other resources.
+
+        * The advantages of using Java includes the following:
+            * **Active Community Support**
+                * Given its popularity and longevity
+            * **High-Quality Learning Resources**
+                * Learning resources such as detailed documentation, comprehensive books and courses are available to new programmers for additional support
+            * **Inbuilt Functions and Libraries**
+                * Developers do not need to write every new function from scratch
+                * Java provides a rich ecosystem of built-in functions and libraries to develop various applications.
+            * **Security**
+                * The Java security levels and restrictions are highly configurable.
+            * **Platform Indeoendent**
+                * Java code can be written once and run on any underlying platform
+                * **Anywhere" (WORA) Philosophy** Which become a highly sought feature by developers
+
+## Java Virtual Machine (JVM)
+* It is a virtual machine that runs Java Applications as a run-time engine.
+* Two (2) broad categories:
+    * **Compilers**
+        * The program is written in natural English-like syntax with compilers, and then the language then translates the entire code into machine language
+    * **Interpreters**
+        * This checks the bytecode and communicates with the operating system.
+        * Executing the bytecode instructions line by line.
+
+## Java APIs
+* **API (Application Programming Interface)**
+    * These are important software components bundled with the java Platform.
+
+    * **Java APIs**
+        * These are pre-written Java Program that plug and play existing functionality into a code, such as:
+            * Getting the time and date
+            * Performing mathematical operations
+            * Manipulating text
+    
+    
