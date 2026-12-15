@@ -48,13 +48,37 @@
             * It is a program that converts high-level languages into machine readable.
 ## Algorithm
 * It is a set of steps that generates a [finite sequnce] of simple computational operations.
-    * **Pesudocode**
-    * It is a technique used to describe distinc steps of an algorithm that is [much easier to understand for anyone with basic programming knowledge].
-    * **Flowchart**
-    * It is a `[diagrammatic representation]` of the steps of an algorithm.
-    * It is a `[pictorial representation]` that can be used as a substitute for an algorithm.
-    * Flowcharts are classified into two (2) categories:
-        * **Program Flowcharts**
-            * Illustrate the logical steps in a `[software program or programming task]` to understand a process, workflow or algorithm.
-        * **System Flowcharts**
-            * Show how parts of a system work together by displaying the `[Data flow and decisions can affect the events sorrounding it]`
+
+## Pesudocode
+* It is a technique used to describe distinc steps of an algorithm that is [much easier to understand for anyone with basic programming knowledge].
+
+## Flowchart
+* It is a `[diagrammatic representation]` of the steps of an algorithm.
+* It is a `[pictorial representation]` that can be used as a substitute for an algorithm.
+* Flowcharts are classified into two (2) categories:
+    * **Program Flowcharts**
+        * Illustrate the logical steps in a `[software program or programming task]` to understand a process, workflow or algorithm.
+    * **System Flowcharts**
+        * Show how parts of a system work together by displaying the `[Data flow and decisions can affect the events sorrounding it]`
+    **Symbols**
+        * Here are the standard symbols used in program diagram
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
+            * **Terminal** Shows the start and end of computer-related progress 
+                * ![Terminal](../Prelim/Symbols/terminal.png)
