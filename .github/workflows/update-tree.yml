@@ -1,6 +1,7 @@
 name: Update README Map
 
 on:
+  workflow_dispatch:
   push:
     branches: [ main ]
     paths-ignore:
@@ -16,32 +17,31 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: updated readme
+      - name: Generate clickable file tree
         run: |
           python3 -c '
           import os, re
 
-          IGNORE = {".git", ".github"}
+          IGNORE = {".git", ".github", ".gitignore", "README.md"}
 
-          def build_tree(dir_path=".", prefix=""):
+          def build_list(dir_path=".", depth=0):
               entries = sorted(
                   [e for e in os.listdir(dir_path) if e not in IGNORE],
                   key=lambda x: (not os.path.isdir(os.path.join(dir_path, x)), x.lower())
               )
               lines = []
-              for i, entry in enumerate(entries):
-                  is_last = (i == len(entries) - 1)
-                  connector = "└── " if is_last else "├── "
+              indent = "  " * depth
+              for entry in entries:
                   full_path = os.path.join(dir_path, entry).replace("\\", "/")
                   is_dir = os.path.isdir(full_path)
                   link_path = f"{full_path}/" if is_dir else full_path
-                  lines.append(f"{prefix}{connector}**[{entry}](<{link_path}>)**<br>")
+                  label = f"**{entry}/**" if is_dir else entry
+                  lines.append(f"{indent}* [{label}](<{link_path}>)")
                   if is_dir:
-                      extension = "    " if is_last else "│   "
-                      lines.extend(build_tree(full_path, prefix + extension))
+                      lines.extend(build_list(full_path, depth + 1))
               return lines
 
-          tree_md = "\n".join(build_tree())
+          tree_md = "\n".join(build_list())
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
 
@@ -56,7 +56,7 @@ jobs:
               f.write(updated)
           '
 
-      - name: updated readme
+      - name: Commit updated README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
