@@ -11,7 +11,7 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
       * [**Final/**](<./1st year/1st sem/Computer Programming/Final/>)
         * [Strings_And_Arrays.txt](<./1st year/1st sem/Computer Programming/Final/Strings_And_Arrays.txt>)
       * [**Prelim/**](<./1st year/1st sem/Computer Programming/Prelim/>)
-        * [Basics_Of_Programming.txt](<./1st year/1st sem/Computer Programming/Prelim/Basics_Of_Programming.txt>)
+        * [Basics_Of_Programming.md](<./1st year/1st sem/Computer Programming/Prelim/Basics_Of_Programming.md>)
     * [**Introduction to computing/**](<./1st year/1st sem/Introduction to computing/>)
       * [**midterm/**](<./1st year/1st sem/Introduction to computing/midterm/>)
         * [everchanging](<./1st year/1st sem/Introduction to computing/midterm/everchanging>)
