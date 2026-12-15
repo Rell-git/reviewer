@@ -22,7 +22,7 @@ jobs:
           python3 -c '
           import os, re
 
-          IGNORE = {".git", ".github", ".gitignore", "README.md", "Symbol", "Symbols", "symbols"}
+          IGNORE = {".git", ".github", ".gitignore", "README.md", "Symbol", "Symbols", "symbols", "images", "Images"}
 
           def build_list(dir_path=".", depth=0):
               entries = sorted(
