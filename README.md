@@ -18,6 +18,7 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
         * [06_Handout_1.md](<./1st year/1st sem/Computer Programming/PreFinal/06_Handout_1.md>)
       * [**Prelim/**](<./1st year/1st sem/Computer Programming/Prelim/>)
         * [01_Handout_1.md](<./1st year/1st sem/Computer Programming/Prelim/01_Handout_1.md>)
+        * [02_Handout_1.md](<./1st year/1st sem/Computer Programming/Prelim/02_Handout_1.md>)
     * [**Introduction to computing/**](<./1st year/1st sem/Introduction to computing/>)
       * [**midterm/**](<./1st year/1st sem/Introduction to computing/midterm/>)
         * [03_Handout_1.md](<./1st year/1st sem/Introduction to computing/midterm/03_Handout_1.md>)
