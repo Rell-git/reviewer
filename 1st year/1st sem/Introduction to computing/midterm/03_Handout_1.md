@@ -1,189 +1,207 @@
-THE EVERCHANGING COMPUTERS
-│
-├── 1. The Evolution of Computers
-│   ├── Computer
-│   │   └── A programmable computing device that can process,
-│   │       store, and retrieve data.
-│   │
-│   ├── History of Computer
-│   │   └── The term "computer" refers to someone who manually
-│   │       carried out calculations instead of an actual machine.
-│   │
-│   └── The 1940s and 1950s
-│       ├── Large machines consisting of thousands of vacuum tubes.
-│       ├── Typically filled an entire room.
-│       └── Two distinct families:
-│           ├── Digital Computers
-│           │   ├── A sequential device that operates data one at a time.
-│           │   └── Data represented in binary format: 0 and 1.
-│           │
-│           └── Analog Computers
-│               ├── Representation of data reflects the properties
-│               │   of the data being modeled.
-│               └── Data and numbers may be represented by physical
-│                   quantities such as electric voltage.
-│
-├── 2. Analog Computers
-│   │
-│   ├── James Thomson
-│   │   ├── Early foundational work on analog computation.
-│   │   ├── Invented a wheel and a disc integrator.
-│   │   └── Worked with his brother Lord Kelvin.
-│   │
-│   ├── Lord Kelvin
-│   │   ├── Detailed a general-purpose analog machine.
-│   │   └── Built a tide-predicting analog computer used at
-│   │       the Port of Liverpool until the 1960s.
-│   │
-│   ├── Vannevar Bush
-│   │   ├── Developed the first large-scale, general-purpose
-│   │   │   analog computer.
-│   │   └── Differential Analyzer
-│   │       ├── Took up a large table.
-│   │       ├── Weighed 100 tons.
-│   │       └── Allowed integration and differential equation
-│   │           problems to be quickly resolved.
-│   │
-│   └── Analog computers were phased out shortly after World War II.
-│
-├── 3. Digital Computers
-│   │
-│   ├── First Generation – Vacuum Tubes
-│   │   ├── Depended on the flow of electric current through a vacuum.
-│   │   ├── Used thousands of bulky vacuum tubes.
-│   │   ├── Three-terminal device:
-│   │   │   ├── Cathode
-│   │   │   ├── Grid
-│   │   │   └── Plate
-│   │   └── Examples:
-│   │       ├── Atanasoff-Berry Computer (ABC) – 1942
-│   │       ├── Colossus – 1944
-│   │       ├── ENIAC – mid-1940s
-│   │       ├── UNIVAC I – 1951
-│   │       ├── Whirlwind – 1951
-│   │       └── IBM 701 – 1953
-│   │
-│   ├── Second Generation – Transistors
-│   │   ├── Smaller, cheaper, and more reliable than vacuum tubes.
-│   │   ├── Three-terminal, solid-state electronic device.
-│   │   ├── Can control electric current or voltage between
-│   │   │   two terminals.
-│   │   └── University of Manchester
-│   │       ├── Prototype machine appeared in 1953.
-│   │       └── Full-size version commissioned in 1955.
-│   │
-│   ├── Third Generation – Integrated Circuits
-│   │   ├── Jack Kilby of Texas Instruments invented the
-│   │   │   integrated circuit in 1958.
-│   │   ├── A set of electronic circuits on a small chip
-│   │   │   of semiconductor material.
-│   │   ├── Significant advances in speed and efficiency.
-│   │   ├── Users interacted using keyboards and monitors.
-│   │   ├── Interfaced with an operating system.
-│   │   └── Computers became smaller and cheaper.
-│   │
-│   └── Fourth Generation – Microprocessors
-│       ├── Intel P4004 (1969) – world's first microprocessor.
-│       ├── Thousands of integrated circuits placed onto
-│       │   a single silicon chip.
-│       ├── A single chip could contain:
-│       │   ├── CPU
-│       │   ├── Memory
-│       │   └── Input and output controls
-│       └── Microprocessors could fit in the palm.
-│
-├── 4. Hardware and Software
-│   ├── Hardware
-│   │   └── Physical part of the machine.
-│   └── Software
-│       └── A set of instructions that commands the computer
-│           what to do.
-│
-├── 5. Key Components of Computers
-│   │
-│   ├── Input Unit
-│   │   ├── Acquires instructions from users.
-│   │   ├── Takes user commands in the form of data.
-│   │   └── Examples:
-│   │       ├── Keyboard
-│   │       ├── Mouse
-│   │       ├── Scanner
-│   │       ├── Joystick
-│   │       └── Trackball
-│   │
-│   ├── Central Processing Unit (CPU)
-│   │   ├── Understands the command and how it can be achieved.
-│   │   ├── Converts human language into machine language.
-│   │   │
-│   │   ├── Memory Unit
-│   │   │   ├── Saves data from input devices.
-│   │   │   ├── Stores result data from output devices.
-│   │   │   └── Bits and bytes (8 bits) are used to measure data size.
-│   │   │
-│   │   ├── Control Unit
-│   │   │   ├── Manages the computer device functions.
-│   │   │   ├── Maintains data flow inside the system.
-│   │   │   └── Transfers commands to the arithmetic-logic unit.
-│   │   │
-│   │   └── Arithmetic-Logical Unit (ALU)
-│   │       ├── Responsible for mathematical calculations.
-│   │       ├── Used for data comparison and decision-making.
-│   │       └── Addition, subtraction, and multiplication.
-│   │
-│   └── Output Unit
-│       ├── Where the result is shown.
-│       └── Examples:
-│           ├── Monitor
-│           ├── Printer
-│           ├── Projector
-│           ├── Speakers
-│           ├── Headphones
-│           └── Plotters
-│
-└── 6. The Operating System
-    │
-    ├── Operating System (OS)
-    │   ├── A collection of software programs and commands
-    │   │   that control computer hardware.
-    │   ├── Manages hardware to attain good system performance.
-    │   └── Handles processors, input/output devices,
-    │       communication devices, and data.
-    │
-    ├── Advantages of Operating System
-    │   ├── Abstraction – allows users to hide details of hardware.
-    │   ├── Executable Programs – environment where users may
-    │   │   execute programs or applications.
-    │   └── User-friendly – provides easy-to-use format resources.
-    │
-    ├── Disadvantages of Operating System
-    │   ├── Volatility – users may lose all contents stored
-    │   │   whenever an issue occurs.
-    │   ├── Expensive – OS software is costly for small organizations.
-    │   └── Unpredictable – threats can happen anytime.
-    │
-    └── Examples of Operating Systems
-        │
-        ├── Microsoft Windows
-        │   ├── Family of graphical operating systems created by Microsoft.
-        │   ├── Windows 1.0 introduced in 1985.
-        │   └── Over 90% market share in personal computers and laptops
-        │       (as stated in the handout).
-        │
-        ├── Mac OS
-        │   ├── Desktop operating system created by Apple Inc.
-        │   └── Features:
-        │       ├── Graphical user interface
-        │       ├── Multitasking
-        │       └── Memory security
-        │
-        └── Mobile Operating Systems
-            ├── Android
-            │   ├── Developed by Google and the Open Handset Alliance.
-            │   ├── Designed for touchscreen smartphones and tablets.
-            │   └── First Android smartphone released in late 2008.
-            │
-            └── iOS
-                ├── Mobile operating system for Apple's smartphones
-                │   and tablets.
-                ├── Developed from MAC OS/X in 2007.
-                └── Multitasking introduced in 2010 with iOS 4.0.
+
+
+# THE EVERCHANGING COMPUTERS
+
+## 1. WHAT IS A COMPUTER?
+
+- The term computer originally referred to a person who manually performed calculations.
+- During the 1940s–1950s, computers were large machines that used vacuum tubes.
+
+### Types of Computers
+
+| Digital Computer | Analog Computer |
+|---|---|
+| Uses binary numbers (0 and 1) | Uses physical quantities |
+| Performs calculations in steps | Represents continuous values |
+| Uses digital signals | Examples involve voltage and other measurements |
+
+## 2. HISTORY OF ANALOG COMPUTERS
+
+| Person | Contribution |
+|---|---|
+| James Thomson | Wheel and Disc Integrator |
+| Lord Kelvin | General-purpose analog machine and tide-predicting computer |
+| Vannevar Bush | Differential Analyzer |
+
+### Important Terms
+- **Wheel and Disc Integrator** – Developed by James Thomson.
+- **Tide-Predicting Computer** – Used at the Port of Liverpool until the 1960s.
+- **Differential Analyzer** – Large-scale analog computer developed by Vannevar Bush.
+- Could solve integration and differential equations.
+- Weighed approximately 100 tons.
+- Analog computers began to decline after World War II.
+
+## 3. GENERATIONS OF DIGITAL COMPUTERS
+
+| Generation | Main Technology | Important Information |
+|---|---|---|
+| First Generation | Vacuum Tubes | Large, generated heat, and consumed much power |
+| Second Generation | Transistors | Smaller, cheaper, and more reliable |
+| Third Generation | Integrated Circuits (IC) | Faster and more efficient |
+| Fourth Generation | Microprocessors | CPU and other components integrated into a chip |
+
+### First Generation – Vacuum Tubes
+- Used vacuum tubes.
+- Vacuum tubes contain cathode, grid, and plate.
+- Examples:
+  - ABC – 1942
+  - Colossus – 1944
+  - ENIAC – Mid-1940s
+  - UNIVAC I – 1951
+  - Whirlwind – 1951
+  - IBM 701 – 1953
+
+### Second Generation – Transistors
+- Replaced vacuum tubes.
+- Smaller and more reliable.
+- Less expensive.
+- Manchester prototype – 1953.
+- Full-size machine – 1955.
+
+### Third Generation – Integrated Circuits
+- Associated with Jack Kilby of Texas Instruments.
+- Introduced in 1958.
+- Uses semiconductor chips.
+- Improved speed and efficiency.
+- Keyboards, monitors, and operating systems became common.
+
+### Fourth Generation – Microprocessors
+- Uses microprocessors.
+- Intel 4004 (P4004) – 1969, according to the handout.
+- Integrates important computer functions into a silicon chip.
+- Includes CPU, memory, and input/output functions.
+
+## 4. HARDWARE AND SOFTWARE
+
+| Hardware | Software |
+|---|---|
+| Physical parts of a computer | Programs and instructions |
+| Can be touched | Cannot be physically touched |
+| Examples: keyboard, monitor, mouse | Examples: Windows, applications |
+
+## 5. COMPONENTS OF A COMPUTER
+
+| Component | Function |
+|---|---|
+| Input Unit | Accepts data and instructions |
+| CPU | Processes data and controls operations |
+| Memory Unit | Stores data and instructions |
+| Control Unit | Directs computer operations |
+| ALU | Performs arithmetic and logical operations |
+| Output Unit | Presents processed information |
+
+### Input Devices
+- Keyboard
+- Mouse
+- Scanner
+- Joystick
+- Trackball
+
+### CPU
+**Central Processing Unit**
+- Known as the brain of the computer.
+- Responsible for processing and controlling operations.
+
+### Control Unit (CU)
+- Directs and manages computer operations.
+- Controls the flow of data and instructions.
+
+### Arithmetic Logic Unit (ALU)
+- Performs arithmetic operations.
+- Performs logical comparisons.
+
+### Memory Unit
+- Stores data and instructions.
+- Holds information needed by the computer.
+
+### Bits and Bytes
+- Bit = Smallest unit of data.
+- Byte = 8 bits.
+
+### Output Devices
+- Monitor
+- Printer
+- Projector
+- Speakers
+- Headphones
+- Plotter
+
+## 6. OPERATING SYSTEM (OS)
+
+**Definition:** System software that manages computer hardware and software resources.
+
+### Advantages
+- Abstraction – Hides complicated hardware details.
+- Executable Programs – Allows programs to run.
+- User-Friendly – Makes computers easier to use.
+
+### Disadvantages
+- Volatility
+- Expensive
+- Unpredictable
+
+## 7. EXAMPLES OF OPERATING SYSTEMS
+
+| Operating System | Developer | Important Information |
+|---|---|---|
+| Windows | Microsoft | Windows 1.0 released in 1985 |
+| Mac OS | Apple | Supports GUI, multitasking, and memory security |
+| Android | Google / Open Handset Alliance | Designed for touchscreen devices |
+| iOS | Apple | Derived from Mac OS X |
+
+### Windows
+- Developed by Microsoft.
+- Windows 1.0 – 1985.
+
+### Mac OS
+- Developed by Apple.
+- Features graphical user interface (GUI).
+- Supports multitasking and memory security.
+
+### Android
+- Developed by Google and the Open Handset Alliance.
+- Designed for touchscreen devices.
+- First Android smartphone released in late 2008.
+
+### iOS
+- Developed by Apple.
+- Derived from Mac OS X in 2007.
+- Multitasking introduced in iOS 4.0 (2010).
+
+
+##
+##
+##
+##
+##
+## QUICK MEMORIZATION
+
+### Computer Generations
+1. First = Vacuum Tubes
+2. Second = Transistors
+3. Third = Integrated Circuits
+4. Fourth = Microprocessors
+
+### Computer Components
+- Input = Receives data
+- CPU = Processes data
+- Memory = Stores data
+- CU = Controls operations
+- ALU = Calculates and compares
+- Output = Displays results
+
+### Important People
+- James Thomson = Wheel and Disc Integrator
+- Lord Kelvin = Tide-Predicting Computer
+- Vannevar Bush = Differential Analyzer
+- Jack Kilby = Integrated Circuits
+
+### Important Years
+- 1942 = ABC
+- 1944 = Colossus
+- 1951 = UNIVAC I and Whirlwind
+- 1953 = IBM 701
+- 1958 = Integrated Circuits
+- 1985 = Windows 1.0
+- 2008 = First Android smartphone
+- 2010 = iOS 4.0 multitasking

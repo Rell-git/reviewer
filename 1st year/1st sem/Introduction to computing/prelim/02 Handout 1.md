@@ -1,131 +1,109 @@
-THE MODERN COMPUTING
-│
-├── 1. The Current Status of Computing
-│   └── Post-PC Era
-│       └── Connected devices are replacing traditional desktop
-│           and laptop computers.
-│
-├── 2. Modern Computing Technologies
-│   │
-│   ├── Cloud Computing
-│   │   ├── Application of hardware and software to deliver
-│   │   │   readily available, on-demand, and measured
-│   │   │   computing services over the Internet.
-│   │   ├── Data is stored in a "cloud," which symbolizes the Internet.
-│   │   ├── Lets users open files and use applications anywhere
-│   │   │   using whichever device has access to the Internet.
-│   │   └── Examples:
-│   │       ├── Google Drive and iCloud – cloud storage.
-│   │       ├── Google Translate – translates words, dialects,
-│   │       │   phrases, and web pages.
-│   │       └── Netflix, Apple TV, and Deezer – streaming services.
-│   │
-│   ├── Virtualization
-│   │   ├── Simulates hardware functions by creating multiple
-│   │   │   virtual machines on a physical server. 
-│   │   ├── Detaches software from hardware.
-│   │   └── Applications:
-│   │       ├── Server Virtualization – one server supports
-│   │       │   different functions.
-│   │       ├── Desktop Virtualization – several desktop
-│   │       │   operating systems from a single computer.
-│   │       └── Storage Virtualization – connected devices,
-│   │           servers, and applications acquire information
-│   │           from a centralized dashboard.
-│   │
-│   ├── Internet of Things (IoT)
-│   │   ├── Network of physical objects that automatically
-│   │   │   share data over the Internet.
-│   │   ├── Allows faster information exchange and communication.
-│   │   └── Key Technologies:
-│   │       ├── RFID – found in electronic tags and smart cards.
-│   │       ├── Sensor Technology – detects and collects
-│   │       │   environmental signals such as temperature,
-│   │       │   humidity, and speed.
-│   │       └── Embedded Systems – hardware and software
-│   │           are integrated to provide specific functions.
-│   │           Examples: ATM, digital cameras, calculators.
-│   │
-│   ├── Big Data
-│   │   ├── Massive and complex datasets.
-│   │   ├── Characteristics:
-│   │   │   ├── Volume – amount of data.
-│   │   │   ├── Variety – types of data.
-│   │   │   └── Velocity – rate of data collection and analysis.
-│   │   └── Applications:
-│   │       ├── Banking – track financial market activities
-│   │       │   and catch illegal trading activities.
-│   │       ├── Healthcare – acquire data from thousands
-│   │       │   of patients for evidence-based medicine.
-│   │       └── Education – measure a teacher's effectiveness.
-│   │
-│   ├── Artificial Intelligence (AI)
-│   │   ├── Machines can learn from experience, adjust to new inputs,
-│   │   │   and do human-like activities.
-│   │   └── Applications:
-│   │       ├── Facial recognition.
-│   │       ├── Voice recognition.
-│   │       ├── Chatbots.
-│   │       ├── Robots.
-│   │       ├── Virtual assistants such as Siri and Alexa.
-│   │       └── E-payments.
-│   │
-│   ├── Fog Computing
-│   │   ├── Expansion of the idea of cloud computing proposed by Cisco.
-│   │   ├── Data and application sets are stored in edge devices.
-│   │   ├── Servers are placed near the end-users.
-│   │   └── Allows local data analytics and management.
-│   │
-│   └── Edge Computing
-│       ├── Decentralized and distributed cloud computing.
-│       ├── Computing infrastructure is close to data sources.
-│       ├── Raw data is analyzed locally instead of transferred
-│       │   to the cloud.
-│       └── Plays a critical role in progressing IoT developments.
-│
-├── 3. Various Impacts of Computing in Different Industries
-│   │
-│   ├── Business Organizations
-│   │   ├── Use computers to organize data effectively.
-│   │   ├── Microsoft Excel and SQL Database lessen
-│   │   │   the amount of human error.
-│   │   ├── Data spreadsheets take the place of data storage
-│   │   │   and processing in office cabinets.
-│   │   └── Makes error-tracking easier.
-│   │
-│   ├── Banking Industries
-│   │   ├── Use computers for better transaction processes.
-│   │   ├── ATMs allow users to deposit and withdraw money
-│   │   │   anywhere and anytime.
-│   │   └── Bank tellers manage customer files and accounts
-│   │       using computers.
-│   │
-│   ├── Education
-│   │   ├── Provides accessible, quality, and higher levels
-│   │   │   of education.
-│   │   ├── Blended learning.
-│   │   └── Online degrees and courses.
-│   │
-│   ├── Healthcare
-│   │   ├── Patient treatment and medical history are stored
-│   │   │   in a database.
-│   │   ├── Records are easily accessible to doctors.
-│   │   └── Medical applications and hardware equipment
-│   │       make diagnosis faster and easier.
-│   │
-│   ├── Government
-│   │   ├── Stores public information using computing equipment.
-│   │   ├── Makes government works faster and more reliable.
-│   │   └── Creates more accurate results and services.
-│   │
-│   └── Robotics
-│       ├── Supports computers for science, engineering,
-│       │   research, and machines.
-│       ├── Factory and machine robots can perform several tasks
-│       │   considered complex for human abilities.
-│       └── Sophia the Robot
-│           ├── Social humanoid robot.
-│           ├── Created by Hanson Robotics.
-│           └── First activated in February 2016.
-│
-└── END OF HANDOUT
+# MODERN COMPUTING
+
+
+**Post-PC Era**
+- Connected devices are replacing traditional desktop and laptop computers.
+- People can access technology using different devices.
+
+## 2. MODERN COMPUTING TECHNOLOGIES
+
+| Technology | Keywords / Meaning |
+|---|---|
+| Cloud Computing | On-demand Internet services; cloud storage |
+| Virtualization | Creates virtual versions of hardware or software |
+| Internet of Things (IoT) | Physical objects connected to the Internet |
+| Big Data | Extremely large amounts of data |
+| Artificial Intelligence (AI) | Machines that learn and perform human-like tasks |
+| Fog Computing | Processing data near end-users using nearby servers |
+| Edge Computing | Processing data close to where data is generated |
+
+### Cloud Computing
+- Provides services through the Internet.
+- Allows users to store and access files online.
+- Examples: Google Drive, iCloud, Google Translate, Netflix.
+
+### Virtualization
+- Separates software from physical hardware.
+- Allows multiple virtual environments.
+- Types:
+  - Server Virtualization
+  - Desktop Virtualization
+  - Storage Virtualization
+
+### Internet of Things (IoT)
+- Connects physical objects that can collect and share data.
+- Uses RFID, sensors, and embedded systems.
+- Examples: ATMs, cameras, and smart devices.
+
+### Big Data
+- Handles massive amounts of information.
+- Three V's:
+  - **Volume** – Amount of data
+  - **Variety** – Different types of data
+  - **Velocity** – Speed of data generation
+
+Applications:
+- Banking
+- Healthcare
+- Education
+
+### Artificial Intelligence (AI)
+- Enables machines to learn from experience and adapt.
+- Examples:
+  - Facial recognition
+  - Voice recognition
+  - Chatbots
+  - Robots
+  - Siri and Alexa
+  - Electronic payments
+
+### Fog Computing
+- Introduced by Cisco.
+- Uses servers and devices near end-users.
+- Helps process and analyze data locally.
+
+### Edge Computing
+- Processes raw data near its source.
+- Uses decentralized or distributed computing.
+- Commonly used with IoT devices.
+
+## 3. IMPACT OF COMPUTING IN DIFFERENT INDUSTRIES
+
+| Industry | Impact |
+|---|---|
+| Business | Uses Excel and SQL for organizing data and reducing errors |
+| Banking | Helps manage transactions, ATMs, and customer records |
+| Education | Provides online learning and accessible education |
+| Healthcare | Stores patient records and supports diagnosis |
+| Government | Provides faster and more reliable public services |
+| Robotics | Supports science, engineering, research, and factory work |
+
+### Important Example: Sophia
+- Sophia is a social humanoid robot.
+- Developed by Hanson Robotics.
+- First activated in February 2016.
+
+##
+##
+##
+##
+##
+## QUICK MEMORIZATION
+
+- **Cloud** = Internet services and storage
+- **Virtualization** = Virtual version of hardware/software
+- **IoT** = Connected physical objects
+- **Big Data** = Massive information
+- **AI** = Machine intelligence
+- **Fog** = Processing near end-users
+- **Edge** = Processing near data source
+
+### BIG DATA: 3 V's
+- Volume = Amount
+- Variety = Types
+- Velocity = Speed
+
+### REMEMBER
+- Cisco = Fog Computing
+- Hanson Robotics = Sophia
+- February 2016 = Sophia's first activation

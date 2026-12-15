@@ -1,141 +1,177 @@
-THE POWER OF THE WEB AND THE INTERNET
-│
-├── Web vs. Internet
-│   │
-│   ├── Web (World Wide Web)
-│   │   ├── A network of web pages that are found using a link address.
-│   │   ├── Interconnected nature, designed to easily get various resources.
-│   │   └── Documents interconnected through hypertext or hypermedia links.
-│   │       └── Hyperlinks – electronic connections that link similar
-│   │           pieces of information.
-│   │
-│   ├── Brief History of the Web
-│   │   │
-│   │   ├── Tim Burners-Lee
-│   │   │   ├── British scientist who invented the Web (WWW).
-│   │   │   ├── Invented in 1989 while working at CERN.
-│   │   │   ├── First proposal: March 1989.
-│   │   │   ├── Second proposal: May 1990.
-│   │   │   ├── Formalized as a management proposal: November 1990.
-│   │   │   └── First Web server and browser running at CERN:
-│   │   │       By the end of 1990.
-│   │   │
-│   │   ├── The First-Ever Website
-│   │   │   ├── First web page went live: August 6, 1991.
-│   │   │   └── Address:
-│   │   │       http://info.cern.ch/hypertext/WWW/TheProject.html
-│   │   │
-│   │   └── Extension and Going Global
-│   │       ├── March 1991 – WWW software became available to
-│   │       │   colleagues that use CERN computers.
-│   │       ├── August 1991 – Burners-Lee announced his work on
-│   │       │   Internet newsgroups.
-│   │       ├── 1993 – NCSA released versions for PC and Macintosh.
-│   │       └── Reliable and user-friendly browsers had an immediate
-│   │           impact on the World Wide Web.
-│   │
-│   ├── The Internet
-│   │   ├── A massive interconnection of networks connecting
-│   │   │   millions of computers globally.
-│   │   ├── Network of physical cables:
-│   │   │   ├── Copper telephone wires
-│   │   │   ├── TV cables
-│   │   │   └── Fiber optic cables
-│   │   ├── Wireless connections:
-│   │   │   ├── Wi-Fi
-│   │   │   └── 3G/4G
-│   │   └── Internet Connection Process
-│   │       ├── Entering a website.
-│   │       ├── Computer sends a request over the wires to a server.
-│   │       ├── Server recovers the website.
-│   │       └── Retrieved data is sent back to the computer.
-│   │
-│   ├── Brief History of the Internet
-│   │   │
-│   │   ├── The 1960s
-│   │   │   ├── 1962 – Joseph Carl Robnett Licklider started an idea~
-│   │   │   │   for a global computer network.
-│   │   │   ├── Leonard Kleinrock, Thomas Merrill, and
-│   │   │   │   Lawrence G. Roberts – packet-switching theory.
-│   │   │   └── Roberts published a plan for ARPANET
-│   │   │       (Advanced Research Projects Agency Network).
-│   │   │
-│   │   ├── The 1980s
-│   │   │   ├── 1982 – PhoneNet system was founded.
-│   │   │   ├── First commercial network: Telenet.
-│   │   │   ├── Paul Mockapetris, Jon Postel, and Craig Partridge
-│   │   │   │   developed the Domain Name System.
-│   │   │   └── 1984 – symbolics.com became the first domain.
-│   │   │
-│   │   ├── The 1990s
-│   │   │   ├── ARPANET was decommissioned.
-│   │   │   ├── Tim Berners-Lee and colleagues at CERN developed:
-│   │   │   │   ├── Hypertext Markup Language (HTML)
-│   │   │   │   └── Uniform Resource Locator (URL)
-│   │   │   ├── 1995 – Microsoft launched Windows 95.
-│   │   │   ├── Online businesses:
-│   │   │   │   ├── Amazon
-│   │   │   │   ├── Yahoo
-│   │   │   │   └── eBay
-│   │   │   └── Java is created, enabling animation on websites.
-│   │   │
-│   │   └── The 2000s
-│   │       ├── Rise and burst of the dot-com bubble or Internet bubble.
-│   │       ├── Period: 1995–2000.
-│   │       ├── By 2001, most dot-com companies were gone.
-│   │       ├── Google rose to domination in the search engine market.
-│   │       └── Emergence of:
-│   │           ├── Wi-Fi
-│   │           └── Mobile internet devices like smartphones.
-│   │
-│   └── Web vs. Internet
-│       ├── Web is an application built on the Internet.
-│       ├── Internet – infrastructure that connects computer networks.
-│       ├── Web – system of information accessible through the Internet.
-│       └── Email uses SMTP (Simple Mail Transfer Protocol).
-│
-└── How the Web and the Internet Changed the World
-    │
-    ├── Communication
-    │   ├── Email and social media sites provide easier and instant
-    │   │   communication.
-    │   ├── Messages sent via mail can take days up to weeks.
-    │   └── Misunderstanding is a risk through impulsive messaging.
-    │
-    ├── Information
-    │   ├── Access to various information resources.
-    │   ├── E-book format.
-    │   ├── Search engine sites like Google.
-    │   ├── Research and learning of new skills and knowledge.
-    │   └── Downside:
-    │       ├── False information or "fake news".
-    │       ├── Misinformation aims to deceive.
-    │       └── Fact-check using reputable websites and trusted resources.
-    │
-    ├── Entertainment
-    │   ├── Social media applications:
-    │   │   ├── Facebook
-    │   │   └── Twitter
-    │   ├── Gaming websites:
-    │   │   ├── Twitch
-    │   │   └── YouTube Gaming
-    │   ├── Streaming services:
-    │   │   ├── Netflix
-    │   │   ├── Disney+
-    │   │   ├── Spotify
-    │   │   └── Apple Music
-    │   └── Adverse effect:
-    │       ├── Lack of real human connection and interaction.
-    │       └── Unhealthy habit that leads to fatigue.
-    │
-    └── Education
-        ├── Played a significant role in lockdowns caused by
-        │   the COVID-19 pandemic.
-        ├── Forced every education system to adapt to an
-        │   online learning model.
-        ├── Video conferencing tools – effective for online classes.
-        ├── Online learning platforms:
-        │   └── NEO eLMS portal.
-        └── One effect:
-            └── Students became too reliant and too comfortable
-                in their classes.
+
+
+# THE POWER OF THE WEB AND THE INTERNET
+
+## 1. WORLD WIDE WEB (WWW)
+
+**Definition:**
+- A collection of interconnected web pages.
+- Uses hyperlinks and hypermedia to connect information.
+
+### Tim Berners-Lee
+- British scientist.
+- Invented the World Wide Web in 1989.
+- Worked at CERN.
+
+### Important Dates
+
+| Date | Event |
+|---|---|
+| March 1989 | First proposal for the Web |
+| May 1990 | Further proposal |
+| November 1990 | Web project formalized |
+| End of 1990 | First web server and browser created |
+| August 6, 1991 | First website went live |
+| 1993 | NCSA released versions for PC and Mac |
+
+### First Website
+- Address: http://info.cern.ch/hypertext/WWW/TheProject.html
+- August 6, 1991 – First website went live.
+- In 1991, the software became available to CERN colleagues and was announced through newsgroups.
+
+## 2. INTERNET
+
+**Definition:**
+- A global network of connected computer networks.
+- Connects devices and allows them to exchange information.
+
+### How the Internet Works
+1. The client sends a request to a server.
+2. The server receives and processes the request.
+3. The server retrieves the requested website.
+4. The server sends the data back to the client.
+
+### Internet Connections
+- Copper cables
+- Television cables
+- Fiber-optic cables
+- Wi-Fi
+- 3G and 4G
+
+## 3. HISTORY OF THE INTERNET
+
+### 1960s
+- J.C.R. Licklider proposed the idea of a global network in 1962.
+- Leonard Kleinrock, Larry Roberts, and other researchers contributed to packet switching and networking.
+- Roberts developed the ARPANET plan.
+
+### 1980s
+
+| Year | Event |
+|---|---|
+| 1982 | PhoneNet |
+| 1982 | Telenet became an early commercial network |
+| 1984 | DNS was developed by Mockapetris, Postel, and Partridge |
+| 1984 | Symbolics.com became the first registered domain name |
+
+### 1990s
+- ARPANET was decommissioned.
+- HTML and URL became important Web technologies.
+- 1995 – Windows 95 released.
+- Amazon, Yahoo, and eBay became popular Internet companies.
+- Java was used for website animation.
+
+### 2000s
+- Dot-com bubble happened around 1995–2000.
+- Many Internet companies disappeared by 2001.
+- Google became a dominant search engine.
+- Wi-Fi and mobile Internet became more common.
+
+## 4. DIFFERENCE BETWEEN WEB AND INTERNET
+
+| Internet | World Wide Web |
+|---|---|
+| Global network infrastructure | System of connected information and web pages |
+| Connects computers and networks | Uses the Internet to access websites |
+| Includes different services | One service that runs through the Internet |
+
+### Important Terms
+- **SMTP** – Simple Mail Transfer Protocol.
+- Used for sending email.
+- **HTML** – HyperText Markup Language.
+- Used to structure web pages.
+- **URL** – Uniform Resource Locator.
+- The address of a resource on the Web.
+
+## 5. HOW THE WEB AND INTERNET CHANGED THE WORLD
+
+### Communication
+**Positive Effects**
+- Email and social media make communication faster.
+- People can connect from different places.
+
+**Negative Effects**
+- Messages can be misunderstood.
+- Online communication may cause misunderstandings.
+
+### Information
+**Positive Effects**
+- E-books and online resources are accessible.
+- Google helps users find information.
+- Makes research easier.
+
+**Negative Effects**
+- Fake news and misinformation can spread.
+- Information should be checked before sharing.
+
+### Entertainment
+**Examples**
+- Facebook
+- Twitter
+- Twitch
+- YouTube Gaming
+- Netflix
+- Disney+
+- Spotify
+- Apple Music
+
+**Negative Effects**
+- Too much screen time may cause fatigue.
+- Can reduce face-to-face interaction.
+
+### Education
+**Positive Effects**
+- Online learning became useful during COVID-19.
+- Video conferencing supports remote classes.
+- NEO eLMS provides an online learning platform.
+
+**Negative Effects**
+- Over-reliance on technology may affect learning.
+- Internet access and devices may not be available to everyone.
+
+##
+##
+##
+##
+##
+## QUICK MEMORIZATION
+
+### Web vs Internet
+- Internet = Network infrastructure.
+- Web = Websites and connected information.
+
+### Important Person
+- Tim Berners-Lee = Inventor of the World Wide Web.
+- CERN = Where the Web was developed.
+
+### Important Dates
+- 1962 = Licklider's global network idea.
+- 1982 = PhoneNet.
+- 1984 = DNS and Symbolics.com.
+- 1989 = WWW proposed.
+- 1990 = Web project formalized.
+- August 6, 1991 = First website went live.
+- 1993 = NCSA PC and Mac versions.
+- 1995 = Windows 95.
+
+### Internet Process
+1. Client sends request.
+2. Server receives request.
+3. Server retrieves information.
+4. Server sends data to client.
+
+### Four Effects of the Internet
+1. Communication
+2. Information
+3. Entertainment
+4. Education
