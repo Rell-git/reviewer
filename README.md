@@ -12,7 +12,7 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
         * [07_Handout_1.txt](<./1st year/1st sem/Computer Programming/Final/07_Handout_1.txt>)
       * [**Midterm/**](<./1st year/1st sem/Computer Programming/Midterm/>)
         * [03_Handout_1.md](<./1st year/1st sem/Computer Programming/Midterm/03_Handout_1.md>)
-        * [04_Handout_2.md](<./1st year/1st sem/Computer Programming/Midterm/04_Handout_2.md>)
+        * [04_Handout_1.md](<./1st year/1st sem/Computer Programming/Midterm/04_Handout_1.md>)
       * [**PreFinal/**](<./1st year/1st sem/Computer Programming/PreFinal/>)
         * [05_Handout_1.md](<./1st year/1st sem/Computer Programming/PreFinal/05_Handout_1.md>)
         * [06_Handout_1.md](<./1st year/1st sem/Computer Programming/PreFinal/06_Handout_1.md>)
