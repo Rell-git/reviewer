@@ -39,4 +39,21 @@
                 * **Performing mathematical operations**
                 * **Manipulating text**
     
+## Java Skeleton
+``Skeleton.java``
+``` java
+class Skeleton {
+    public static void main(String[] args) {
+        System,out.println("First Java Application"); //for display
+    }
+}
+
+```
+* Reserved Words:
+    * Reserved words or **Keywords** are special word significant to the Java compiler.
+    * These are cannot be used as **Variables**
+    <details>
+    <summary>Examples</summary>
+        abstract, continue, assert, boolean, break, byte, case, catch, char, class, const, continue, default, do, double, else, enum, extends, final, finally, float, for, goto, if, implements, import, instanceof, int, interface, long, native, new, package, private, protected, public, return, short, static, strictfp, super, switch, synchronized, this, throw, throws, transient, try, void, volatile, while
+    <details>
 
