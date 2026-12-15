@@ -4,7 +4,7 @@
     * Known as [CODES, WRITTEN OR PROGRAMMED]
     
 ## Programming
-* it is the art and science of instructing computers to perform tasks using:
+* It is the art and science of instructing computers to perform tasks using:
     * **Programming Language**
     * **Programming Paradigms**
         * The Term `[Paradigms]` is synonymous with `[Pattern]`.
@@ -60,25 +60,3 @@
         * Illustrate the logical steps in a `[software program or programming task]` to understand a process, workflow or algorithm.
     * **System Flowcharts**
         * Show how parts of a system work together by displaying the `[Data flow and decisions can affect the events sorrounding it]`
-    **Symbols**
-        * Here are the standard symbols used in program diagram
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
-            * **Terminal** Shows the start and end of computer-related progress 
-                * ![Terminal](../Prelim/Symbols/terminal.png)
