@@ -8,8 +8,10 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 ├── **[1st year](<./1st year/>)**<br>
 │   ├── **[1st sem](<./1st year/1st sem/>)**<br>
 │   │   ├── **[Computer Programming](<./1st year/1st sem/Computer Programming/>)**<br>
-│   │   │   └── **[Final](<./1st year/1st sem/Computer Programming/Final/>)**<br>
-│   │   │       └── **[Reviewer_07_Handout_1.txt](<./1st year/1st sem/Computer Programming/Final/Reviewer_07_Handout_1.txt>)**<br>
+│   │   │   ├── **[Final](<./1st year/1st sem/Computer Programming/Final/>)**<br>
+│   │   │   │   └── **[Reviewer_07_Handout_1.txt](<./1st year/1st sem/Computer Programming/Final/Reviewer_07_Handout_1.txt>)**<br>
+│   │   │   └── **[Midterm](<./1st year/1st sem/Computer Programming/Midterm/>)**<br>
+│   │   │       └── **[test](<./1st year/1st sem/Computer Programming/Midterm/test>)**<br>
 │   │   ├── **[Introduction to computing](<./1st year/1st sem/Introduction to computing/>)**<br>
 │   │   │   ├── **[midterm](<./1st year/1st sem/Introduction to computing/midterm/>)**<br>
 │   │   │   │   ├── **[everchanging](<./1st year/1st sem/Introduction to computing/midterm/everchanging>)**<br>
@@ -29,6 +31,5 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 ├── **[4th year](<./4th year/>)**<br>
 │   └── **[instruction.md](<./4th year/instruction.md>)**<br>
 ├── **[.gitignore](<./.gitignore>)**<br>
-├── **[README.md](<./README.md>)**<br>
-└── **[test](<./test>)**<br>
+└── **[README.md](<./README.md>)**<br>
 <!-- TREE_END -->
