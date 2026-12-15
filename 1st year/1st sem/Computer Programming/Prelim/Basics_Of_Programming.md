@@ -9,26 +9,26 @@
     * **Programming Paradigms**
         * The Term `[Paradigms]` is synonymous with `[Pattern]`.
         * `[Paradigm]` or `[Pattern]` refers to  the different approaches to structuring and organizing codes.
-            1) Procedural Programming / Imperative Programming
+            1. Procedural Programming / Imperative Programming
                 * It focuses on organizing code into reusable procedures or functions
                 * It emphasize the sequence of steps to execute a program 
-            2) Object-oriented programming (OOP)
+            2. Object-oriented programming (OOP)
                 * It `[Revolves]` around the concepts of objects that [encapsulate data] and behavior that promotes:
                 * `[Modularity, Code Resuability, Scalability]`
-            3) Functional Programming
+            3. Functional Programming
                 * Treats computation as evaluating mathematical functions emphasizing:
                 * Consistency, and avoiding side effects.
     
 ## Programming Languages
 * Numerous programming languages are available, each with its unique syntax, features, areas of specialization and community support
     * This can be classified into two (2) Low-Level and High-Level Languages.
-        1) Low-level Language
+        1. Low-level Language
             * A Programming language that is `[CLOSER TO MACHINE CODE AND HARDWARE]`
                 * Assembly language
                     * Uses Specific Instructions to control a computer's `[Hardware]`
                 * Machine Language
                     * All instructions are written as binary numbers `[1 and 0]`
-        2) High-level Language
+        2. High-level Language
             * A programming language `[DESIGNED TO BE EASY FOR HUMANS TO READ]`.
     
 ## Other Programming Terminologies
