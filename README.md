@@ -1,8 +1,14 @@
-# The Ultimate Reviewer
+# THE ULTIMATE REVIEWER
+This is a collaborative academic repository designed to serve as an `ULTIMATE REVIEWER` for Advance Study and to help achieve better scores in college. 
 
-This is a collaborative academic repository designed to serve as an `ULTIMATE REVIEWER` for Advance Study and to help achieve better scores in college. This repository is Organized by year level, semester, and subject for quick navigation through handouts.
+This repository is organized by year level, semester, and subject for quick navigation through handouts.
 
-## Directories
+* **PS:** We'll keep this repository, updated as always
+* **Contributors:**
+    *  [rell-git](https://github.com/rell-git)
+    * [chrsct](https://github.com/chrsct)
+
+## DIRECTORIES / FILES
 
 <!-- TREE_START -->
 <details open>
