@@ -5,59 +5,151 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 ## Reviewer Map
 
 <!-- TREE_START -->
-* [**Year 1/**](<./Year 1/>)
-  * [**1st sem/**](<./Year 1/1st sem/>)
-    * [**Computer Programming 1/**](<./Year 1/1st sem/Computer Programming 1/>)
-      * [**Midterm/**](<./Year 1/1st sem/Computer Programming 1/Midterm/>)
-        * [03_Handout_1.md](<./Year 1/1st sem/Computer Programming 1/Midterm/03_Handout_1.md>)
-        * [04_Handout_1.md](<./Year 1/1st sem/Computer Programming 1/Midterm/04_Handout_1.md>)
-      * [**PreFinal/**](<./Year 1/1st sem/Computer Programming 1/PreFinal/>)
-        * [**Final/**](<./Year 1/1st sem/Computer Programming 1/PreFinal/Final/>)
-          * [07_Handout_1.txt](<./Year 1/1st sem/Computer Programming 1/PreFinal/Final/07_Handout_1.txt>)
-        * [05_Handout_1.md](<./Year 1/1st sem/Computer Programming 1/PreFinal/05_Handout_1.md>)
-        * [06_Handout_1.md](<./Year 1/1st sem/Computer Programming 1/PreFinal/06_Handout_1.md>)
-      * [**Prelim/**](<./Year 1/1st sem/Computer Programming 1/Prelim/>)
-        * [01_Handout_1.md](<./Year 1/1st sem/Computer Programming 1/Prelim/01_Handout_1.md>)
-        * [02_Handout_1.md](<./Year 1/1st sem/Computer Programming 1/Prelim/02_Handout_1.md>)
-    * [**Introduction to computing/**](<./Year 1/1st sem/Introduction to computing/>)
-      * [**Final/**](<./Year 1/1st sem/Introduction to computing/Final/>)
-        * [07_Handout_1.md](<./Year 1/1st sem/Introduction to computing/Final/07_Handout_1.md>)
-        * [08_Handout_1.md](<./Year 1/1st sem/Introduction to computing/Final/08_Handout_1.md>)
-      * [**Midterm/**](<./Year 1/1st sem/Introduction to computing/Midterm/>)
-        * [03_Handout_1.md](<./Year 1/1st sem/Introduction to computing/Midterm/03_Handout_1.md>)
-        * [04_Handout_1.md](<./Year 1/1st sem/Introduction to computing/Midterm/04_Handout_1.md>)
-      * [**PreFinal/**](<./Year 1/1st sem/Introduction to computing/PreFinal/>)
-        * [05_Handout_1.md](<./Year 1/1st sem/Introduction to computing/PreFinal/05_Handout_1.md>)
-        * [06_Handout_1.md](<./Year 1/1st sem/Introduction to computing/PreFinal/06_Handout_1.md>)
-      * [**Prelim/**](<./Year 1/1st sem/Introduction to computing/Prelim/>)
-        * [01_Handout_1.md](<./Year 1/1st sem/Introduction to computing/Prelim/01_Handout_1.md>)
-        * [02_Handout_1.md](<./Year 1/1st sem/Introduction to computing/Prelim/02_Handout_1.md>)
-    * [**Philippine Pop Culture/**](<./Year 1/1st sem/Philippine Pop Culture/>)
-      * [**Final/**](<./Year 1/1st sem/Philippine Pop Culture/Final/>)
-        * [Reviewer_04_Handout_1A.txt](<./Year 1/1st sem/Philippine Pop Culture/Final/Reviewer_04_Handout_1A.txt>)
-    * [**Understanding The Self/**](<./Year 1/1st sem/Understanding The Self/>)
-      * [**Final/**](<./Year 1/1st sem/Understanding The Self/Final/>)
-        * [09_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/Final/09_Handout_1A.pdf>)
-        * [10_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/Final/10_Handout_1A.pdf>)
-        * [11_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/Final/11_Handout_1A.pdf>)
-      * [**Midterm/**](<./Year 1/1st sem/Understanding The Self/Midterm/>)
-        * [instructions.md](<./Year 1/1st sem/Understanding The Self/Midterm/instructions.md>)
-      * [**PreFinal/**](<./Year 1/1st sem/Understanding The Self/PreFinal/>)
-        * [06_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/06_Handout_1A.pdf>)
-        * [07_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/07_Handout_1A.pdf>)
-        * [07_Handout_2A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/07_Handout_2A.pdf>)
-        * [08_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/08_Handout_1A.pdf>)
-        * [08_Handout_2A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/08_Handout_2A.pdf>)
-        * [08_Handout_3A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/08_Handout_3A.pdf>)
-      * [**Prelim/**](<./Year 1/1st sem/Understanding The Self/Prelim/>)
-        * [instructions.md](<./Year 1/1st sem/Understanding The Self/Prelim/instructions.md>)
-  * [**2nd sem/**](<./Year 1/2nd sem/>)
-    * [OOP](<./Year 1/2nd sem/OOP>)
-* [**Year 2/**](<./Year 2/>)
-  * [instruction.md](<./Year 2/instruction.md>)
-* [**Year 3/**](<./Year 3/>)
-  * [instruction.md](<./Year 3/instruction.md>)
-* [**Year 4/**](<./Year 4/>)
-  * [instruction.md](<./Year 4/instruction.md>)
-* [LICENSE](<./LICENSE>)
+<details open>
+<summary><b>Year 1/</b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;<b>1st sem/</b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Computer Programming 1/</b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Midterm/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Midterm/03_Handout_1.md">03_Handout_1.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Midterm/04_Handout_1.md">04_Handout_1.md</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>PreFinal/</b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Final/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/Final/07_Handout_1.txt">07_Handout_1.txt</a><br>
+
+</details>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/05_Handout_1.md">05_Handout_1.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/06_Handout_1.md">06_Handout_1.md</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prelim/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Prelim/01_Handout_1.md">01_Handout_1.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Prelim/02_Handout_1.md">02_Handout_1.md</a><br>
+
+</details>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Introduction to computing/</b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Final/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Final/07_Handout_1.md">07_Handout_1.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Final/08_Handout_1.md">08_Handout_1.md</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Midterm/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Midterm/03_Handout_1.md">03_Handout_1.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Midterm/04_Handout_1.md">04_Handout_1.md</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>PreFinal/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/PreFinal/05_Handout_1.md">05_Handout_1.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/PreFinal/06_Handout_1.md">06_Handout_1.md</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prelim/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Prelim/01_Handout_1.md">01_Handout_1.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Prelim/02_Handout_1.md">02_Handout_1.md</a><br>
+
+</details>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Philippine Pop Culture/</b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Final/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Philippine%20Pop%20Culture/Final/Reviewer_04_Handout_1A.txt">Reviewer_04_Handout_1A.txt</a><br>
+
+</details>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Understanding The Self/</b></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Final/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Final/09_Handout_1A.pdf">09_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Final/10_Handout_1A.pdf">10_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Final/11_Handout_1A.pdf">11_Handout_1A.pdf</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Midterm/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Midterm/instructions.md">instructions.md</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>PreFinal/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/PreFinal/06_Handout_1A.pdf">06_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/PreFinal/07_Handout_1A.pdf">07_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/PreFinal/07_Handout_2A.pdf">07_Handout_2A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/PreFinal/08_Handout_1A.pdf">08_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/PreFinal/08_Handout_2A.pdf">08_Handout_2A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/PreFinal/08_Handout_3A.pdf">08_Handout_3A.pdf</a><br>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prelim/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Prelim/instructions.md">instructions.md</a><br>
+
+</details>
+
+</details>
+
+</details>
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;<b>2nd sem/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/2nd%20sem/OOP">OOP</a><br>
+
+</details>
+
+</details>
+<details open>
+<summary><b>Year 2/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%202/instruction.md">instruction.md</a><br>
+
+</details>
+<details open>
+<summary><b>Year 3/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%203/instruction.md">instruction.md</a><br>
+
+</details>
+<details open>
+<summary><b>Year 4/</b></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%204/instruction.md">instruction.md</a><br>
+
+</details>
+<code>└──</code> <a href="./LICENSE">LICENSE</a><br>
 <!-- TREE_END -->
