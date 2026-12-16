@@ -69,8 +69,8 @@ This repository is organized by year level, semester, and subject for quick navi
 <summary><b>Final/</b></summary>
 <blockquote>
 
-<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Final/07_Handout_1.md">07_Handout_1.md</a><br>
-<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Final/08_Handout_1.md">08_Handout_1.md</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Final/07_Handout_1.pdf">07_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Final/08_Handout_1.pdf">08_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
@@ -78,8 +78,8 @@ This repository is organized by year level, semester, and subject for quick navi
 <summary><b>Midterm/</b></summary>
 <blockquote>
 
-<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Midterm/03_Handout_1.md">03_Handout_1.md</a><br>
-<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Midterm/04_Handout_1.md">04_Handout_1.md</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Midterm/03_Handout_1.pdf">03_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Midterm/04_Handout_1.pdf">04_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
@@ -87,8 +87,8 @@ This repository is organized by year level, semester, and subject for quick navi
 <summary><b>PreFinal/</b></summary>
 <blockquote>
 
-<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/PreFinal/05_Handout_1.md">05_Handout_1.md</a><br>
-<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/PreFinal/06_Handout_1.md">06_Handout_1.md</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/PreFinal/05_Handout_1.pdf">05_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/PreFinal/06_Handout_1.pdf">06_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
@@ -96,8 +96,8 @@ This repository is organized by year level, semester, and subject for quick navi
 <summary><b>Prelim/</b></summary>
 <blockquote>
 
-<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Prelim/01_Handout_1.md">01_Handout_1.md</a><br>
-<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Prelim/02_Handout_1.md">02_Handout_1.md</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Prelim/01_Handout_1.pdf">01_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Introduction%20to%20computing/Prelim/02_Handout_1.pdf">02_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
