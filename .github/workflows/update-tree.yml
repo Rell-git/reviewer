@@ -30,7 +30,6 @@ jobs:
                   key=lambda x: (not os.path.isdir(os.path.join(dir_path, x)), x.lower())
               )
               lines = []
-              pad = "&nbsp;" * (depth * 4)
 
               for i, entry in enumerate(entries):
                   full_path = os.path.join(dir_path, entry).replace("\\", "/")
@@ -39,14 +38,16 @@ jobs:
                   if is_dir:
                       open_attr = " open" if depth == 0 else ""
                       lines.append(f"<details{open_attr}>")
-                      lines.append(f"<summary>{pad}<b>{entry}/</b></summary>\n")
+                      lines.append(f"<summary><b>{entry}/</b></summary>")
+                      lines.append("<blockquote>\n")
                       lines.extend(build_expandable(full_path, depth + 1))
-                      lines.append("\n</details>")
+                      lines.append("\n</blockquote>")
+                      lines.append("</details>")
                   else:
                       is_last = (i == len(entries) - 1)
                       connector = "└──" if is_last else "├──"
                       encoded_path = urllib.parse.quote(full_path, safe="/")
-                      lines.append(f"{pad}<code>{connector}</code> <a href=\"{encoded_path}\">{entry}</a><br>")
+                      lines.append(f"<code>{connector}</code> <a href=\"{encoded_path}\">{entry}</a><br>")
 
               return lines
 
