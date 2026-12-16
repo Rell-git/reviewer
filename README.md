@@ -43,6 +43,7 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
       * [**Midterm/**](<./Year 1/1st sem/Understanding The Self/Midterm/>)
         * [instructions.md](<./Year 1/1st sem/Understanding The Self/Midterm/instructions.md>)
       * [**PreFinal/**](<./Year 1/1st sem/Understanding The Self/PreFinal/>)
+        * [06_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/06_Handout_1A.pdf>)
         * [07_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/07_Handout_1A.pdf>)
         * [07_Handout_2A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/07_Handout_2A.pdf>)
         * [08_Handout_1A.pdf](<./Year 1/1st sem/Understanding The Self/PreFinal/08_Handout_1A.pdf>)
