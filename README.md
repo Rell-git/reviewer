@@ -133,5 +133,4 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 </details>
 
 </details>
-<code>└──</code> <a href="./LICENSE">LICENSE</a><br>
 <!-- TREE_END -->
