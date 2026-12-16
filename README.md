@@ -52,4 +52,5 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
   * [instruction.md](<./Year 3/instruction.md>)
 * [**Year 4/**](<./Year 4/>)
   * [instruction.md](<./Year 4/instruction.md>)
+* [LICENSE](<./LICENSE>)
 <!-- TREE_END -->
