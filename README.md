@@ -177,4 +177,4 @@ This repository is organized by year level, semester, and subject for quick navi
 <!-- TREE_END -->
 
 ## DISCLAIMER 
-* These reviewers are personal study notes and summaries created for educational purposes only. All original course concepts and handout references belong to their respective owners.
+* These reviewers are personal study notes and summaries created for educational purposes only. All original course concepts and handout references belong to their respective owners. 
