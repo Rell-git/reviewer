@@ -165,14 +165,6 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 
 </blockquote>
 </details>
-<details>
-<summary><b>2nd sem/</b></summary>
-<blockquote>
-
-<code>└──</code> <a href="./Year%201/2nd%20sem/OOP">OOP</a><br>
-
-</blockquote>
-</details>
 
 </blockquote>
 </details>
