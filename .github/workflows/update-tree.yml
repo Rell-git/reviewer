@@ -17,31 +17,40 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate clickable file tree
+      - name: Generate expandable file tree
         run: |
           python3 -c '
-          import os, re
+          import os, re, urllib.parse
 
-          IGNORE = {".git", ".github", ".gitignore", "README.md", "Symbol", "Symbols", "symbols", "images", "Images"}
+          IGNORE = {".git", ".github", ".gitignore", "README.md", "Symbol", "Symbols", "symbols", "Images", "images", "Image", "image"}
 
-          def build_list(dir_path=".", depth=0):
+          def build_expandable(dir_path=".", depth=0):
               entries = sorted(
                   [e for e in os.listdir(dir_path) if e not in IGNORE],
                   key=lambda x: (not os.path.isdir(os.path.join(dir_path, x)), x.lower())
               )
               lines = []
-              indent = "  " * depth
-              for entry in entries:
+              pad = "&nbsp;" * (depth * 4)
+
+              for i, entry in enumerate(entries):
                   full_path = os.path.join(dir_path, entry).replace("\\", "/")
                   is_dir = os.path.isdir(full_path)
-                  link_path = f"{full_path}/" if is_dir else full_path
-                  label = f"**{entry}/**" if is_dir else entry
-                  lines.append(f"{indent}* [{label}](<{link_path}>)")
+
                   if is_dir:
-                      lines.extend(build_list(full_path, depth + 1))
+                      open_attr = " open" if depth == 0 else ""
+                      lines.append(f"<details{open_attr}>")
+                      lines.append(f"<summary>{pad}<b>{entry}/</b></summary>\n")
+                      lines.extend(build_expandable(full_path, depth + 1))
+                      lines.append("\n</details>")
+                  else:
+                      is_last = (i == len(entries) - 1)
+                      connector = "└──" if is_last else "├──"
+                      encoded_path = urllib.parse.quote(full_path, safe="/")
+                      lines.append(f"{pad}<code>{connector}</code> <a href=\"{encoded_path}\">{entry}</a><br>")
+
               return lines
 
-          tree_md = "\n".join(build_list())
+          tree_md = "\n".join(build_expandable())
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
 
