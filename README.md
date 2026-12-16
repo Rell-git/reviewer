@@ -101,7 +101,9 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 <details>
 <summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Midterm/</b></summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Midterm/instructions.md">instructions.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Midterm/03_Handout_1A.pdf">03_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Midterm/04_Handout_1A.pdf">04_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Midterm/05_Handout_1A.pdf">05_Handout_1A.pdf</a><br>
 
 </details>
 <details>
@@ -118,7 +120,8 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 <details>
 <summary>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Prelim/</b></summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Prelim/instructions.md">instructions.md</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>├──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Prelim/01_Handout_1A.pdf">01_Handout_1A.pdf</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%201/1st%20sem/Understanding%20The%20Self/Prelim/02_Handout_1A.pdf">02_Handout_1A.pdf</a><br>
 
 </details>
 
