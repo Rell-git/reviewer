@@ -1,8 +1,8 @@
-# Scratchpad
+# The Ultimate Reviewer
 
-A collaborative academic repository designed to serve as an ultimate reviewer for advance study and to help achieve better scores in school. Organized by year level, semester, and subject for quick navigation through handouts, notes, and study guides.
+This is a collaborative academic repository designed to serve as an `ULTIMATE REVIEWER` for Advance Studies and to help achieve better scores in college. This repository is Organized by year level, semester, and subject for quick navigation through handouts.
 
-## Reviewer Map
+## Directories
 
 <!-- TREE_START -->
 <details open>
