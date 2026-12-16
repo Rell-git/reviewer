@@ -87,11 +87,11 @@
 
 ### Important Terms
 - **SMTP** – Simple Mail Transfer Protocol.
-- Used for sending email.
+    - Used for sending email.
 - **HTML** – HyperText Markup Language.
-- Used to structure web pages.
+    - Used to structure web pages.
 - **URL** – Uniform Resource Locator.
-- The address of a resource on the Web.
+    - The address of a resource on the Web.
 
 ## 5. HOW THE WEB AND INTERNET CHANGED THE WORLD
 

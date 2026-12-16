@@ -5,7 +5,7 @@
 
 | Keyword | Answer |
 |---|---|
-| Computing | Any activity that uses computers to manage, process, and communicate information. |
+| Computing | Any activity that uses computers to `manage, process, and communicate information`. |
 
 ---
 

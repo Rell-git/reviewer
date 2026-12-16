@@ -1,6 +1,6 @@
 #### Input and Output
 *   **Input**
-    *   It is the process of [ENTERING DATA IN SOFTWARE] running on a computer through typed text, various types of files, or mouse commands.
+    *   It is the process of `[ENTERING DATA IN SOFTWARE]` running on a computer through typed text, various types of files, or mouse commands.
 *   **Output**
     *   It is the [DATA PROCESSED BY THE SOFTWARE] that can be directed at printers, screens, monitors, and other devices that display output.
     *   Programmers' output is usually a [WORKING APPLICATION OR SOFTWARE].
@@ -8,6 +8,7 @@
 #### Output
 *   A program must perform or produce any type of output to be considered useful.
 *   In programming, only [OUTPUT TO A SCREEN] is expected.
+----
 *   **Console Output (`System.out`)**
     *   Java uses `System.out` to refer to the [CONSOLE OUTPUT], the output sent to the monitor.
     *   Statements are terminated with a semi-colon (`;`).
@@ -32,6 +33,7 @@ class OutputSample {
 #### Input
 *   Input is vital because it is the way to [CHANGE THE OUTPUT OF A PROGRAM] without editing and recompiling it before executing again.
 *   Unlike output, input is [NOT DIRECTLY SUPPORTED BY JAVA].
+----
 *   **Packages and `import` Statement**
     *   All predefined classes and methods in the Java API are organized into [PACKAGES].
     *   `import java.util.Scanner;`: Imports the `Scanner` class of the `java.util` package.
