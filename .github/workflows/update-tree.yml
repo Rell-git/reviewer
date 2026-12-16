@@ -22,7 +22,7 @@ jobs:
           python3 -c '
           import os, re, urllib.parse
 
-          IGNORE = {".git", ".github", ".gitignore", "README.md", "Symbol", "Symbols", "symbols", "Images", "images", "Image", "image"}
+          IGNORE = {".git", ".github", ".gitignore", "README.md", "Symbol", "Symbols", "symbols", "Images", "images", "Image", "image", "Year 2", "Year 3", "Year 4",}
 
           def build_expandable(dir_path=".", depth=0):
               entries = sorted(
