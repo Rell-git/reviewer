@@ -18,11 +18,19 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 <blockquote>
 
 <details>
+<summary><b>Final/</b></summary>
+<blockquote>
+
+<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Final/07_Handout_1.pdf">07_Handout_1.pdf</a><br>
+
+</blockquote>
+</details>
+<details>
 <summary><b>Midterm/</b></summary>
 <blockquote>
 
-<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Midterm/03_Handout_1.md">03_Handout_1.md</a><br>
-<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Midterm/04_Handout_1.md">04_Handout_1.md</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Midterm/03_Handout_1.pdf">03_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Midterm/04_Handout_1.pdf">04_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
@@ -30,16 +38,8 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 <summary><b>PreFinal/</b></summary>
 <blockquote>
 
-<details>
-<summary><b>Final/</b></summary>
-<blockquote>
-
-<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/Final/07_Handout_1.txt">07_Handout_1.txt</a><br>
-
-</blockquote>
-</details>
-<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/05_Handout_1.md">05_Handout_1.md</a><br>
-<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/06_Handout_1.md">06_Handout_1.md</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/05_Handout_1.pdf">05_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/PreFinal/06_Handout_1.pdf">06_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
@@ -47,8 +47,8 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 <summary><b>Prelim/</b></summary>
 <blockquote>
 
-<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Prelim/01_Handout_1.md">01_Handout_1.md</a><br>
-<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Prelim/02_Handout_1.md">02_Handout_1.md</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Prelim/01_Handout_1.pdf">01_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Computer%20Programming%201/Prelim/02_Handout_1.pdf">02_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
