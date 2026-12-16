@@ -133,23 +133,5 @@ A collaborative academic repository designed to serve as an ultimate reviewer fo
 </details>
 
 </details>
-<details open>
-<summary><b>Year 2/</b></summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%202/instruction.md">instruction.md</a><br>
-
-</details>
-<details open>
-<summary><b>Year 3/</b></summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%203/instruction.md">instruction.md</a><br>
-
-</details>
-<details open>
-<summary><b>Year 4/</b></summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;<code>└──</code> <a href="./Year%204/instruction.md">instruction.md</a><br>
-
-</details>
 <code>└──</code> <a href="./LICENSE">LICENSE</a><br>
 <!-- TREE_END -->
