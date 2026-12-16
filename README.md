@@ -1,6 +1,6 @@
 # The Ultimate Reviewer
 
-This is a collaborative academic repository designed to serve as an `ULTIMATE REVIEWER` for Advance Studies and to help achieve better scores in college. This repository is Organized by year level, semester, and subject for quick navigation through handouts.
+This is a collaborative academic repository designed to serve as an `ULTIMATE REVIEWER` for Advance Study and to help achieve better scores in college. This repository is Organized by year level, semester, and subject for quick navigation through handouts.
 
 ## Directories
 
