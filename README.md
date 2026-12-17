@@ -105,14 +105,38 @@ This repository is organized by year level, semester, and subject for quick navi
 </blockquote>
 </details>
 <details>
-<summary><b>Philippine Pop Culture/</b></summary>
+<summary><b>Philippine Popular Culture/</b></summary>
 <blockquote>
 
 <details>
 <summary><b>Final/</b></summary>
 <blockquote>
 
-<code>└──</code> <a href="./Year%201/1st%20sem/Philippine%20Pop%20Culture/Final/Reviewer_04_Handout_1A.txt">Reviewer_04_Handout_1A.txt</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/Philippine%20Popular%20Culture/Final/04_Handout_1.pdf">04_Handout_1.pdf</a><br>
+
+</blockquote>
+</details>
+<details>
+<summary><b>Midterm/</b></summary>
+<blockquote>
+
+<code>└──</code> <a href="./Year%201/1st%20sem/Philippine%20Popular%20Culture/Midterm/02_Handout_1.pdf">02_Handout_1.pdf</a><br>
+
+</blockquote>
+</details>
+<details>
+<summary><b>Prefinal/</b></summary>
+<blockquote>
+
+<code>└──</code> <a href="./Year%201/1st%20sem/Philippine%20Popular%20Culture/Prefinal/03_Handout_1.pdf">03_Handout_1.pdf</a><br>
+
+</blockquote>
+</details>
+<details>
+<summary><b>Prelim/</b></summary>
+<blockquote>
+
+<code>└──</code> <a href="./Year%201/1st%20sem/Philippine%20Popular%20Culture/Prelim/01_Handout_1.pdf">01_Handout_1.pdf</a><br>
 
 </blockquote>
 </details>
