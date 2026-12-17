@@ -120,6 +120,51 @@ This repository is organized by year level, semester, and subject for quick navi
 </blockquote>
 </details>
 <details>
+<summary><b>The Contemporary World/</b></summary>
+<blockquote>
+
+<details>
+<summary><b>Final/</b></summary>
+<blockquote>
+
+<code>├──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Final/06_Handout_1.pdf">06_Handout_1.pdf</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Final/06_Handout_2.pdf">06_Handout_2.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Final/07_Handout_1.pdf">07_Handout_1.pdf</a><br>
+
+</blockquote>
+</details>
+<details>
+<summary><b>Midterm/</b></summary>
+<blockquote>
+
+<code>├──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Midterm/03_Handout_1.pdf">03_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Midterm/03_Handout_2.pdf">03_Handout_2.pdf</a><br>
+
+</blockquote>
+</details>
+<details>
+<summary><b>Prefinal/</b></summary>
+<blockquote>
+
+<code>├──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Prefinal/04_Handout_1.pdf">04_Handout_1.pdf</a><br>
+<code>├──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Prefinal/05_Handout_1.pdf">05_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Prefinal/05_Handout_2.pdf">05_Handout_2.pdf</a><br>
+
+</blockquote>
+</details>
+<details>
+<summary><b>Prelim/</b></summary>
+<blockquote>
+
+<code>├──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Prelim/01_Handout_1.pdf">01_Handout_1.pdf</a><br>
+<code>└──</code> <a href="./Year%201/1st%20sem/The%20Contemporary%20World/Prelim/02_Handout_1.pdf">02_Handout_1.pdf</a><br>
+
+</blockquote>
+</details>
+
+</blockquote>
+</details>
+<details>
 <summary><b>Understanding The Self/</b></summary>
 <blockquote>
 
